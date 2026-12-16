@@ -558,7 +558,7 @@ export const Cadastro = () => {
                     fallback={
                       <Box
                         sx={{
-                          height: { xs: 250, sm: 320 },
+                          height: { xs: 280, sm: 360 },
                           display: "grid",
                           placeItems: "center",
                           border: 1,
@@ -581,8 +581,8 @@ export const Cadastro = () => {
                     color="text.secondary"
                     sx={{ display: "block", mt: 1.25, mb: 2 }}
                   >
-                    Clique no mapa para definir a localização. O marcador e as
-                    coordenadas serão atualizados juntos.
+                    Clique no mapa ou arraste o marcador para ajustar a posição.
+                    As coordenadas acompanham o ponto selecionado.
                     {isLocating ? " Buscando sua posição atual…" : ""}
                   </Typography>
                   <Box
