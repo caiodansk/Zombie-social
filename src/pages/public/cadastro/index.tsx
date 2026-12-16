@@ -567,7 +567,7 @@ export const Cadastro = () => {
                           color: "text.secondary",
                         }}
                       >
-                        Carregando mapa…
+                        Carregando mapa….
                       </Box>
                     }
                   >
